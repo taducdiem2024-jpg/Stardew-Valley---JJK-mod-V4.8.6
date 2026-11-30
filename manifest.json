@@ -1,0 +1,19 @@
+{
+  "Name": "Unified JJK Domains - Cursed Energy & Black Flash",
+  "Author": "AUTHOR NAME - REPLACE BEFORE UPLOAD",
+  "Version": "4.8.5",
+  "Description": "Adds Hakari, Sukuna, Gojo, and Todo domain mechanics, Cursed Energy, training, and Black Flash. Large optional Domain soundtrack WAVs are omitted from this compact package.",
+  "UniqueID": "OpenAI.HakariDomainFeverTime",
+  "EntryDll": "HakariDomainMod.dll",
+  "MinimumApiVersion": "4.0.0",
+  "Dependencies": [
+    {
+      "UniqueID": "Pathoschild.ContentPatcher",
+      "IsRequired": false
+    },
+    {
+      "UniqueID": "Cursedcure.SatoruGojoNPC",
+      "IsRequired": false
+    }
+  ]
+}
